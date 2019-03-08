@@ -7,7 +7,8 @@ performance and tuning guides, SQL language guides, or release bulletins.
 I am also equally comfortable with Windows or UNIX, and have authored in Stuctured FrameMaker,
 DITA CMS, and Markdown.
 
-Below are links to some of my writing samples:
+Below are links to some of my writing samples.
+
 AWS
 * [Migrating Data to SAP ASE on AWS](https://drive.google.com/open?id=1upaJqbiMrSNKkso_utBnYJ8SQOFqVlAv)
 * [Quick Start Guide for Subscription Versions of SAP ASE on AWS, Public Cloud Edition, Premium](https://drive.google.com/open?id=12tUUQ9VOPjN9_WBMVByjNDY4DbkQqaCC)
