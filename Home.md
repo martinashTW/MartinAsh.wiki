@@ -1,6 +1,6 @@
 # Writing Sample Repository
 I'm a technical writer with over 20 years' experience. I have a deep understanding of
-relational database internals, and have lead a writing teams of 3 to 6 people. At one point 
+relational database internals, and have lead writing teams of 3 to 6 people, and at one point 
 working as the team's publications manager. I'm equally comfortable writing installation guides,
 performance and tuning guides, SQL language guides, or release bulletins.
 
