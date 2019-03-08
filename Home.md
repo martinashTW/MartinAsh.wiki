@@ -17,6 +17,14 @@ AWS
 on AWS](https://drive.google.com/open?id=1yiBQpZG6g1b_GM1GLZ1Nu-fNrnubBCqD)
 
 User Guides
-* [
+* [Compression Users Guide](https://drive.google.com/open?id=1usV6N2QwTLhJDrJIn86Ule0W8KCnnnXZ)
+* [In-Memory Database Users Guide](https://drive.google.com/open?id=1GYoEe6prZYr9bPkepMkLaqlS42VlbvT4)
+*[]()
+*[]()
+*[]()
+*[]()
+*[]()
+*[]()
+*[]()
 
 
