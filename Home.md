@@ -1,11 +1,8 @@
 # Writing Sample Repository
-I'm a technical writer with over 20 years' experience. I have a deep understanding of
-relational database internals, and have lead writing teams of 3 to 6 people, and at one point 
-working as the team's publications manager. I'm equally comfortable writing installation guides,
-performance and tuning guides, SQL language guides, or release bulletins.
 
-I am also equally comfortable with Windows or UNIX, and have authored in Stuctured FrameMaker,
-DITA CMS, and Markdown.
+I'm a technical writer with over 20 years' experience. I have a deep understanding of relational database internals and the needs of database administrators and developers. I have led writing teams of 3 to 6 people, and worked briefly as the team's publications manager. I'm equally comfortable writing installation guides, performance and tuning guides, SQL language guides, and release bulletins.
+
+I am also equally comfortable with Windows and UNIX, and have authored in Structured FrameMaker, oXygen, and Markdown.
 
 Below are links to some of my writing samples.
 
