@@ -13,12 +13,12 @@
         <li>This is a link to the jellyfish image <a 
      href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/Resources/jellyfish.jpg">
      <p> Jelly Fish</a>
-     <p>This is a link to the main.js file: <a 
+        <li>This is a link to the main.js file: <a 
      href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/main.js">
-     <p> main.js</a></p>
-     <p>This is a link to the styles.css file: <a 
+     <p> main.js</a>
+        <li>This is a link to the styles.css file: <a 
      href="https://github.com/CRMDoc/TechWriterTechnicalExercise/blob/master/styles.css">
-     <p> styles.css</a></p>
+     <p> styles.css</a>
       </div>
     </div>
     <div>
