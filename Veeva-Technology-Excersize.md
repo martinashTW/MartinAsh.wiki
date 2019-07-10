@@ -19,6 +19,9 @@
         <li>This is a link to the styles.css file: <a 
      href="https://github.com/CRMDoc/TechWriterTechnicalExercise/blob/master/styles.css">
      <p> styles.css</a>
+        <li>Click the button below to open the Veeva homepage: <a
+     href="https://www.veeva.com/">   
+      <p>Veeva Home Page</a>
       </div>
     </div>
     <div>
