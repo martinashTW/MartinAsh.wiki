@@ -5,7 +5,7 @@
   <body>
     <div class="header-bar">
       <h1>This is a Test Site</h1>
-      --<p>This is normally hidden!</p>>
+      --This is normally hidden! >
     </div>
     <div class="banner">
       <h2>Below are the References:</h1> 
