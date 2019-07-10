@@ -11,10 +11,13 @@
       <h2>Below are the References:</h1> 
      <p>This is a link to the jellyfish image <a 
      href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/Resources/jellyfish.jpg">
-     <p> Click me!</a></p>
+     <p> Jelly Fish</a></p>
      <p>This is a link to the main.js file: <a 
      href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/main.js">
-     <p> Click me next!</a></p>
+     <p> main.js</a></p>
+     <p>This is a link to the styles.css file: <a 
+     href="https://github.com/CRMDoc/TechWriterTechnicalExercise/blob/master/styles.css">
+     <p> styles.css</a></p>
        <div class="centered">
         <div class="content">Hello!</div>
         <div><a class="btn" href=""> Click Here </a></div>
