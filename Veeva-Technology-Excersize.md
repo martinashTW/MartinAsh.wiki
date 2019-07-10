@@ -8,7 +8,8 @@
       <p>This is normally hidden!</p>
     </div>
     <div class="banner">
-      <p><a href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/Resources/jellyfish.jpg">Link to Jellyfish image</a></p>
+      <p><a 
+     href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/Resources/jellyfish.jpg">Link to the Jellyfish image</a></p>
       <p>Click to view the jelly fish image:</p>
       <img src="Resources/jellyfish.png">
       <div class="centered">
