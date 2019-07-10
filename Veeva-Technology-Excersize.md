@@ -8,7 +8,7 @@
       <p>This is normally hidden!</p>
     </div>
     <div class="banner">
-      <p>Click [https://github.com/CRMDoc/TechWriterTechnicalExercise/blob/master/Resources/jellyfish.jpg](HERE) to view the jelly fish image:</p>
+      <p>Click [HERE](https://github.com/CRMDoc/TechWriterTechnicalExercise/blob/master/Resources/jellyfish.jpg)to view the jelly fish image:</p>
       <img src="Resources/jellyfish.png">
       <div class="centered">
         <div class="content">Hello!</div>
