@@ -11,9 +11,7 @@
       <p>Below is a link to the jellyfish image <a 
      href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/Resources/jellyfish.jpg">
      <p> Click me!</a></p>
-      <p>Click to view the jelly fish image:</p>
-      <img src="Resources/jellyfish.png">
-      <div class="centered">
+       <div class="centered">
         <div class="content">Hello!</div>
         <div><a class="btn" href=""> Click Here </a></div>
       </div>
