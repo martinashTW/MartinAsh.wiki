@@ -8,7 +8,7 @@
       <!___This is normally hidden!
     </div>
     <div class="banner">
-      <h2>Below are the References:</h1> 
+      <h2>Below are the References:</h2> 
      <ul>
         <li>This is a link to the jellyfish image <a 
      href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/Resources/jellyfish.jpg">
