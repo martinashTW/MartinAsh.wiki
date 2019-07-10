@@ -18,7 +18,6 @@
      <p>This is a link to the styles.css file: <a 
      href="https://github.com/CRMDoc/TechWriterTechnicalExercise/blob/master/styles.css">
      <p> styles.css</a></p>
-        <div><a class="btn" href=""> Click Here </a></div>
       </div>
     </div>
     <div>
