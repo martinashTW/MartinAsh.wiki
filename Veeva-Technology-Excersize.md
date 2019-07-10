@@ -9,9 +9,10 @@
     </div>
     <div class="banner">
       <h2>Below are the References:</h1> 
-     <p>This is a link to the jellyfish image <a 
+     <ul>
+        <li>This is a link to the jellyfish image <a 
      href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/Resources/jellyfish.jpg">
-     <p> Jelly Fish</a></p>
+     <p> Jelly Fish</a>
      <p>This is a link to the main.js file: <a 
      href="https://raw.githubusercontent.com/CRMDoc/TechWriterTechnicalExercise/master/main.js">
      <p> main.js</a></p>
