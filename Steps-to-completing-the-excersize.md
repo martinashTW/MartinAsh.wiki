@@ -5,3 +5,4 @@
 4. Added the commenting text to hide the "This is normal hidden" text. This wasn't part of the excercise text, but I thought it looked unsightly on the page.
 5. Added a link to the **main.js** page.
 6. Added a link to the **style.css** page.
+7. Used the <td> tag to change the Latin text to columns, and added a header to call out this section of the page.
