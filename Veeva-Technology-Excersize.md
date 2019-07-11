@@ -21,7 +21,7 @@
      <p> styles.css</a>
         <li>Click the button below to open the Veeva homepage: <a
      href="https://www.veeva.com/">   
-      <p>Veeva Home Page</a>
+      <p>Click Here</a>
       </div>
     </div>
     <div>
