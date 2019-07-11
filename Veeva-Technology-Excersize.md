@@ -34,5 +34,32 @@
       <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ultricies libero eget justo placerat consequat. Fusce ipsum orci, interdum eu semper at, dignissim sed augue. Curabitur gravida neque justo, a bibendum leo tincidunt a. Nullam cursus erat nec est tristique posuere. Donec urna magna, placerat in nulla a, vehicula elementum mi. Mauris faucibus finibus mauris, nec venenatis arcu rhoncus ac. Phasellus erat nulla, aliquam a enim nec, malesuada blandit dui. Suspendisse laoreet nibh tempor ornare posuere. Integer quis lectus tincidunt, ullamcorper mauris nec, vulputate diam. In vehicula vehicula mauris at vulputate. Vestibulum sodales, arcu in pharetra dignissim, orci ipsum fermentum lorem, sit amet accumsan sapien elit quis ipsum. Vivamus condimentum, enim ut laoreet gravida, purus enim fringilla nunc, porta ultrices ex tellus ac libero. In dignissim libero odio, ut tincidunt nunc sodales quis. Nam commodo nisi id ultricies auctor. Vivamus varius sem sed tortor ornare sagittis. In viverra non lorem eu eleifend. Pellentesque mi libero, euismod ac nisi in, pellentesque posuere neque. Cras at porttitor enim, et eleifend erat. Aliquam erat volutpat. Vivamus sapien ligula, varius sit amet faucibus at, maximus in ipsum. Nunc quis tempor justo.</p>
       <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ultricies libero eget justo placerat consequat. Fusce ipsum orci, interdum eu semper at, dignissim sed augue. Curabitur gravida neque justo, a bibendum leo tincidunt a. Nullam cursus erat nec est tristique posuere. Donec urna magna, placerat in nulla a, vehicula elementum mi. Mauris faucibus finibus mauris, nec venenatis arcu rhoncus ac. Phasellus erat nulla, aliquam a enim nec, malesuada blandit dui. Suspendisse laoreet nibh tempor ornare posuere. Integer quis lectus tincidunt, ullamcorper mauris nec, vulputate diam. In vehicula vehicula mauris at vulputate. Vestibulum sodales, arcu in pharetra dignissim, orci ipsum fermentum lorem, sit amet accumsan sapien elit quis ipsum. Vivamus condimentum, enim ut laoreet gravida, purus enim fringilla nunc, porta ultrices ex tellus ac libero. In dignissim libero odio, ut tincidunt nunc sodales quis. Nam commodo nisi id ultricies auctor. Vivamus varius sem sed tortor ornare sagittis. In viverra non lorem eu eleifend. Pellentesque mi libero, euismod ac nisi in, pellentesque posuere neque. Cras at porttitor enim, et eleifend erat. Aliquam erat volutpat. Vivamus sapien ligula, varius sit amet faucibus at, maximus in ipsum. Nunc quis tempor justo.</p>
   </div>
+<div style="float: left; width: 33%;">
+<ul>
+<li>Left Item 1</li>
+<li>Left Item 2</li>
+<li>Left Item 3</li>
+<li>Left Item 4</li>
+<li>Left Item 5</li>
+</ul>
+</div>
+<div style="float: left; width: 33%;">
+<ul>
+<li>Middle Item 1</li>
+<li>Middle Item 2</li>
+<li>Middle Item 3</li>
+<li>Middle Item 4</li>
+<li>Middle Item 5</li>
+</ul>
+</div>
+<div style="float: right; width: 33%;">
+<ul>
+<li>Right Item 1</li>
+<li>Right Item 2</li>
+<li>Right Item 3</li>
+<li>Right Item 4</li>
+<li>Right Item 5</li>
+</ul>
+</div>
   </body>
 </html>
