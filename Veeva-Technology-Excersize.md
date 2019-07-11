@@ -22,7 +22,18 @@
      href="https://www.veeva.com/">   
       <p>Click Here</a>
     </div>
-    <div class="row">
+<p>Choose your monster's features:</p>
+
+<div>
+  <input type="checkbox" id="scales" name="scales"
+         checked>
+  <label for="scales">Scales</label>
+</div>
+
+<div>
+  <input type="checkbox" id="horns" name="horns">
+  <label for="horns">Horns</label>
+</div>
     <div class="column" style="background-color:#aaa;">
       <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ultricies libero eget justo placerat consequat. Fusce ipsum orci, interdum eu semper at, dignissim sed augue. Curabitur gravida neque justo, a bibendum leo tincidunt a. Nullam cursus erat nec est tristique posuere. Donec urna magna, placerat in nulla a, vehicula elementum mi. Mauris faucibus finibus mauris, nec venenatis arcu rhoncus ac. Phasellus erat nulla, aliquam a enim nec, malesuada blandit dui.Suspendisse laoreet nibh tempor ornare posuere. Integer quis lectus tincidunt, ullamcorper mauris nec, vulputate diam. In vehicula vehicula mauris at vulputate. Vestibulum sodales, arcu in pharetra dignissim, orci ipsum fermentum lorem, sit amet accumsan sapien elit quis ipsum. Vivamus condimentum, enim ut laoreet gravida, purus enim fringilla nunc, porta ultrices ex tellus ac libero. In dignissim libero odio, ut tincidunt nunc sodales quis. Nam commodo nisi id ultricies auctor. Vivamus varius sem sed tortor ornare sagittis. In viverra non lorem eu eleifend. Pellentesque mi libero, euismod ac nisi in, pellentesque posuere neque. Cras at porttitor enim, et eleifend erat. Aliquam erat volutpat. Vivamus sapien ligula, varius sit amet faucibus at, maximus in ipsum. Nunc quis tempor justo.</p>
       <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer efficitur nunc molestie consequat semper. Duis elementum, lacus vitae porta egestas, tortor augue vehicula nisi, sed lacinia risus augue eu orci. Donec vulputate bibendum dolor, nec porta nisl bibendum nec. Sed consequat mauris magna. Nam tristique sagittis diam id laoreet. Mauris auctor faucibus lorem, eleifend iaculis magna tristique vel. Morbi vestibulum pulvinar pulvinar. Sed id libero ante. Nunc vehicula id velit sit amet viverra. Morbi faucibus libero eu ipsum dapibus, eget accumsan nisi mollis. Donec sagittis hendrerit odio, sit amet efficitur nibh tincidunt viverra. Donec egestas pharetra lacus, eu vulputate ex blandit et. Aenean leo est, molestie eu commodo eget, accumsan et mauris. dictum, diam venenatis semper rhoncus, tellus nisl mollis purus, hendrerit auctor eros nisl et nibh. Donec ultrices libero eros, sit amet tincidunt lectus maximus nec. Donec convallis velit ornare lacus volutpat, bibendum imperdiet purus euismod. Fusce aliquam scelerisque aliquam. Praesent condimentum nisl risus, eget iaculis metus aliquet at. Aliquam elementum tincidunt magna vitae porta. Vestibulum pellentesque eros tortor, vitae eleifend enim gravida sit amet. Cras mattis tortor sed euismod lacinia. Proin efficitur, felis ac rutrum vestibulum, augue lorem fringilla magna, ut pharetra magna sem eget orci. Ut metus nibh, consectetur at metus sed, facilisis mattis est.</p>
